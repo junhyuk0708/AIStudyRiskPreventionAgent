@@ -1,0 +1,27 @@
+.venv/
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+data/chroma/*
+!data/chroma/.gitkeep
+data/students/*.sqlite*
+data/students/*.db*
+artifacts/
+# Original teaching files are local inputs, not part of the public portfolio.
+*.ipynb
+*.pdf
+*.ocr.json
+questions.js
+data/questions/imported_questions.json
+data/materials/markdown/imported_*
+data/import_manifest.json
+# ChatGPT-generated teaching files are local inputs; the pilot includes separate sample data.
+ChatGPT_result/
+# Retrieval gold sets quote the licensed course textbook; kept local only.
+data/retrieval_eval/*.json
+*.jfif

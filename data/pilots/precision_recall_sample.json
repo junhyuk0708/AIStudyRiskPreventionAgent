@@ -1,0 +1,16 @@
+{
+  "version": "sample-precision-recall-v1",
+  "origin": "동작 확인용 샘플 자료",
+  "questions": [
+    {"id": "sample-recall-definition", "topic": "recall", "kind": "definition", "group": "sample-recall-definition", "question": "재현율은 어느 집단을 기준으로 계산하나요?", "choices": ["모델이 양성으로 예측한 전체", "실제 양성 전체", "실제 음성 전체", "전체 데이터"], "answer_index": 1, "explanation": "실제 양성 전체인 TP+FN 중 찾아낸 TP의 비율입니다.", "source": "precision_recall_sample.json"},
+    {"id": "sample-recall-calculation", "topic": "recall", "kind": "calculation", "group": "sample-recall-12-3-8", "question": "TP=12, FP=3, FN=8일 때 재현율은 얼마인가요?", "choices": ["0.80", "0.40", "0.60", "0.20"], "answer_index": 2, "explanation": "재현율은 12/(12+8)=0.60입니다. FP는 이 분모에 포함하지 않습니다.", "source": "precision_recall_sample.json"},
+    {"id": "sample-precision-formula", "topic": "precision", "kind": "formula", "group": "sample-precision-formula", "question": "정밀도를 구하는 식을 고르세요.", "choices": ["TP/(TP+FN)", "TN/(TN+FP)", "TP/(TP+TN)", "TP/(TP+FP)"], "answer_index": 3, "explanation": "예측 양성 전체는 TP+FP이고 이 중 실제 양성이 TP입니다.", "source": "precision_recall_sample.json"},
+    {"id": "sample-precision-definition", "topic": "precision", "kind": "definition", "group": "sample-precision-definition", "question": "정밀도의 분모에 FP가 포함되는 이유는 무엇인가요?", "choices": ["실제 양성이기 때문", "모델이 양성이라고 예측했기 때문", "모든 음성을 포함하기 때문", "모델이 놓친 양성이기 때문"], "answer_index": 1, "explanation": "FP는 실제로는 음성이지만 모델이 양성으로 예측한 경우이므로 예측 양성 전체에 포함됩니다.", "source": "precision_recall_sample.json"}
+  ],
+  "materials": [
+    {"id": "confusion_matrix", "title": "TP·FP·FN 구분", "text": "TP는 실제 양성을 양성으로 찾은 경우입니다. FP는 실제 음성을 양성으로 잘못 예측한 경우입니다. FN은 실제 양성을 음성으로 예측해 놓친 경우입니다.", "source": "precision_recall_sample.json", "line_start": null, "line_end": null},
+    {"id": "precision", "title": "정밀도의 기준", "text": "정밀도는 예측 양성 전체 중 실제 양성의 비율입니다. 예측 양성에는 TP와 FP가 포함됩니다. Precision = TP / (TP + FP).", "source": "precision_recall_sample.json", "line_start": null, "line_end": null},
+    {"id": "recall", "title": "재현율의 기준", "text": "재현율은 실제 양성 전체 중 모델이 찾아낸 비율입니다. 실제 양성에는 찾아낸 TP와 놓친 FN이 모두 포함됩니다. Recall = TP / (TP + FN).", "source": "precision_recall_sample.json", "line_start": null, "line_end": null},
+    {"id": "comparison", "title": "정밀도와 재현율 비교", "text": "정밀도는 예측 양성 전체(TP+FP)가 기준입니다. 재현율은 실제 양성 전체(TP+FN)가 기준입니다. FP는 오탐이고 FN은 놓친 양성입니다.", "source": "precision_recall_sample.json", "line_start": null, "line_end": null}
+  ]
+}

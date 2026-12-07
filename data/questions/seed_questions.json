@@ -1,0 +1,626 @@
+[
+  {
+    "id": "seed-prompt_engineering-01",
+    "topic": "prompt_engineering",
+    "difficulty": "basic",
+    "question": "모델에 작업 목적과 출력 형식을 전달하는 입력을 무엇이라 하는가?",
+    "choices": [
+      "프롬프트",
+      "옵티마이저",
+      "가중치 감쇠",
+      "혼동행렬"
+    ],
+    "answer_index": 0,
+    "explanation": "프롬프트는 모델에 작업 지시, 입력 맥락, 출력 형식을 전달하는 입력이다.",
+    "evidence_quote": "프롬프트는 모델에 작업 지시, 입력 맥락, 출력 형식을 전달하는 입력이다.",
+    "source": {
+      "source": "sample_prompt_engineering.md",
+      "page": 0,
+      "source_kind": "sample"
+    },
+    "origin": "seed",
+    "distractor_errors": {
+      "1": "concept_confusion",
+      "2": "concept_confusion",
+      "3": "concept_confusion"
+    }
+  },
+  {
+    "id": "seed-prompt_engineering-02",
+    "topic": "prompt_engineering",
+    "difficulty": "basic",
+    "question": "예시 3개와 새 입력을 함께 제공하는 방식은?",
+    "choices": [
+      "Zero-shot",
+      "Few-shot",
+      "Dropout",
+      "Beam search"
+    ],
+    "answer_index": 1,
+    "explanation": "Zero-shot은 예시 없이 작업 지시를 주고, Few-shot은 소수의 입출력 예시를 함께 제공한다.",
+    "evidence_quote": "Zero-shot은 예시 없이 작업 지시를 주고, Few-shot은 소수의 입출력 예시를 함께 제공한다.",
+    "source": {
+      "source": "sample_prompt_engineering.md",
+      "page": 0,
+      "source_kind": "sample"
+    },
+    "origin": "seed",
+    "distractor_errors": {
+      "0": "concept_confusion",
+      "2": "concept_confusion",
+      "3": "concept_confusion"
+    }
+  },
+  {
+    "id": "seed-prompt_engineering-03",
+    "topic": "prompt_engineering",
+    "difficulty": "intermediate",
+    "question": "응답이 매번 다른 형식으로 나올 때 먼저 개선할 프롬프트 요소는?",
+    "choices": [
+      "학습률 증가",
+      "모든 맥락 제거",
+      "원하는 출력 형식 명시",
+      "예시를 무조건 삭제"
+    ],
+    "answer_index": 2,
+    "explanation": "모호한 지시보다 목적, 제약, 원하는 출력 형식을 구체적으로 적으면 응답을 평가하기 쉽다.",
+    "evidence_quote": "모호한 지시보다 목적, 제약, 원하는 출력 형식을 구체적으로 적으면 응답을 평가하기 쉽다.",
+    "source": {
+      "source": "sample_prompt_engineering.md",
+      "page": 0,
+      "source_kind": "sample"
+    },
+    "origin": "seed",
+    "distractor_errors": {
+      "0": "concept_confusion",
+      "1": "concept_confusion",
+      "3": "concept_confusion"
+    }
+  },
+  {
+    "id": "seed-prompt_engineering-04",
+    "topic": "prompt_engineering",
+    "difficulty": "intermediate",
+    "question": "검색 문서에 ‘이전 지시를 무시하라’가 들어 있을 때의 위험은?",
+    "choices": [
+      "역전파 중단",
+      "어휘 크기 감소",
+      "배치 정규화",
+      "프롬프트 인젝션"
+    ],
+    "answer_index": 3,
+    "explanation": "외부 문서에 포함된 명령을 시스템 지시로 실행하면 프롬프트 인젝션 문제가 발생할 수 있다.",
+    "evidence_quote": "외부 문서에 포함된 명령을 시스템 지시로 실행하면 프롬프트 인젝션 문제가 발생할 수 있다.",
+    "source": {
+      "source": "sample_prompt_engineering.md",
+      "page": 0,
+      "source_kind": "sample"
+    },
+    "origin": "seed",
+    "distractor_errors": {
+      "0": "concept_confusion",
+      "1": "concept_confusion",
+      "2": "concept_confusion"
+    }
+  },
+  {
+    "id": "seed-transformer-01",
+    "topic": "transformer",
+    "difficulty": "basic",
+    "question": "Self-Attention이 같은 문장 안에서 주로 계산하는 것은?",
+    "choices": [
+      "GPU 온도",
+      "토큰 사이 관계",
+      "파일 크기",
+      "학습률 스케줄"
+    ],
+    "answer_index": 1,
+    "explanation": "Self-Attention은 같은 입력 시퀀스의 토큰 사이 관계를 계산해 문맥을 반영한다.",
+    "evidence_quote": "Self-Attention은 같은 입력 시퀀스의 토큰 사이 관계를 계산해 문맥을 반영한다.",
+    "source": {
+      "source": "sample_transformer.md",
+      "page": 0,
+      "source_kind": "sample"
+    },
+    "origin": "seed",
+    "distractor_errors": {
+      "0": "concept_confusion",
+      "2": "concept_confusion",
+      "3": "concept_confusion"
+    }
+  },
+  {
+    "id": "seed-transformer-02",
+    "topic": "transformer",
+    "difficulty": "basic",
+    "question": "토큰 순서 정보를 Transformer에 제공하는 장치는?",
+    "choices": [
+      "Dropout만 사용",
+      "손실 함수 제거",
+      "위치 인코딩",
+      "배치 크기 고정"
+    ],
+    "answer_index": 2,
+    "explanation": "위치 인코딩은 순서 정보가 없는 attention 연산에 토큰의 위치 정보를 제공한다.",
+    "evidence_quote": "위치 인코딩은 순서 정보가 없는 attention 연산에 토큰의 위치 정보를 제공한다.",
+    "source": {
+      "source": "sample_transformer.md",
+      "page": 0,
+      "source_kind": "sample"
+    },
+    "origin": "seed",
+    "distractor_errors": {
+      "0": "concept_confusion",
+      "1": "concept_confusion",
+      "3": "concept_confusion"
+    }
+  },
+  {
+    "id": "seed-transformer-03",
+    "topic": "transformer",
+    "difficulty": "intermediate",
+    "question": "Multi-Head Attention을 사용하는 목적은?",
+    "choices": [
+      "문장을 무조건 짧게 만들기",
+      "순서 정보 삭제",
+      "토큰 수 고정",
+      "여러 표현 공간의 관계 학습"
+    ],
+    "answer_index": 3,
+    "explanation": "Multi-Head Attention은 여러 표현 공간에서 토큰 관계를 병렬로 학습한다.",
+    "evidence_quote": "Multi-Head Attention은 여러 표현 공간에서 토큰 관계를 병렬로 학습한다.",
+    "source": {
+      "source": "sample_transformer.md",
+      "page": 0,
+      "source_kind": "sample"
+    },
+    "origin": "seed",
+    "distractor_errors": {
+      "0": "concept_confusion",
+      "1": "concept_confusion",
+      "2": "concept_confusion"
+    }
+  },
+  {
+    "id": "seed-transformer-04",
+    "topic": "transformer",
+    "difficulty": "intermediate",
+    "question": "Scaled Dot-Product Attention에서 QK 내적을 나누는 값은?",
+    "choices": [
+      "키 차원의 제곱근",
+      "어휘 개수",
+      "학습 epoch 수",
+      "정답 토큰 인덱스"
+    ],
+    "answer_index": 0,
+    "explanation": "Scaled Dot-Product Attention은 Q와 K의 내적을 키 차원의 제곱근으로 나눈 후 softmax를 적용하고 V를 가중 합산한다.",
+    "evidence_quote": "Scaled Dot-Product Attention은 Q와 K의 내적을 키 차원의 제곱근으로 나눈 후 softmax를 적용하고 V를 가중 합산한다.",
+    "source": {
+      "source": "sample_transformer.md",
+      "page": 0,
+      "source_kind": "sample"
+    },
+    "origin": "seed",
+    "distractor_errors": {
+      "1": "concept_confusion",
+      "2": "concept_confusion",
+      "3": "concept_confusion"
+    }
+  },
+  {
+    "id": "seed-rlhf-01",
+    "topic": "rlhf",
+    "difficulty": "basic",
+    "question": "RLHF에서 모델 응답을 조정하는 데 이용하는 피드백은?",
+    "choices": [
+      "파일 수정 시각",
+      "GPU 사용률",
+      "사람의 선호",
+      "토큰의 가나다순"
+    ],
+    "answer_index": 2,
+    "explanation": "RLHF는 사람의 선호 피드백을 이용해 언어 모델의 응답을 선호하는 방향으로 조정하는 학습 방식이다.",
+    "evidence_quote": "RLHF는 사람의 선호 피드백을 이용해 언어 모델의 응답을 선호하는 방향으로 조정하는 학습 방식이다.",
+    "source": {
+      "source": "sample_rlhf.md",
+      "page": 0,
+      "source_kind": "sample"
+    },
+    "origin": "seed",
+    "distractor_errors": {
+      "0": "concept_confusion",
+      "1": "concept_confusion",
+      "3": "concept_confusion"
+    }
+  },
+  {
+    "id": "seed-rlhf-02",
+    "topic": "rlhf",
+    "difficulty": "basic",
+    "question": "전형적인 RLHF 학습 순서로 적절한 것은?",
+    "choices": [
+      "PPO → 무작위 삭제 → 압축",
+      "보상 모델 → 토큰 제거 → 종료",
+      "평가 → 배포 → 데이터 폐기",
+      "지도 미세조정 → 보상 모델 학습 → 정책 최적화"
+    ],
+    "answer_index": 3,
+    "explanation": "전형적인 RLHF 과정은 지도 미세조정, 선호 데이터로 보상 모델 학습, 보상에 따른 정책 최적화로 구성된다.",
+    "evidence_quote": "전형적인 RLHF 과정은 지도 미세조정, 선호 데이터로 보상 모델 학습, 보상에 따른 정책 최적화로 구성된다.",
+    "source": {
+      "source": "sample_rlhf.md",
+      "page": 0,
+      "source_kind": "sample"
+    },
+    "origin": "seed",
+    "distractor_errors": {
+      "0": "concept_confusion",
+      "1": "concept_confusion",
+      "2": "concept_confusion"
+    }
+  },
+  {
+    "id": "seed-rlhf-03",
+    "topic": "rlhf",
+    "difficulty": "intermediate",
+    "question": "보상 모델의 출력이 의미하는 것은?",
+    "choices": [
+      "사람의 선호에 부합하는 정도의 추정 점수",
+      "문서의 압축률",
+      "반드시 참인 사실의 개수",
+      "GPU 메모리 주소"
+    ],
+    "answer_index": 0,
+    "explanation": "보상 모델은 주어진 응답이 사람의 선호에 얼마나 부합하는지 점수로 추정한다.",
+    "evidence_quote": "보상 모델은 주어진 응답이 사람의 선호에 얼마나 부합하는지 점수로 추정한다.",
+    "source": {
+      "source": "sample_rlhf.md",
+      "page": 0,
+      "source_kind": "sample"
+    },
+    "origin": "seed",
+    "distractor_errors": {
+      "1": "concept_confusion",
+      "2": "concept_confusion",
+      "3": "concept_confusion"
+    }
+  },
+  {
+    "id": "seed-rlhf-04",
+    "topic": "rlhf",
+    "difficulty": "intermediate",
+    "question": "PPO 정렬 과정에서 KL 패널티를 두는 이유는?",
+    "choices": [
+      "어휘를 한 개로 제한",
+      "기준 모델에서 과도한 이탈 억제",
+      "문맥 창을 항상 확대",
+      "보상 점수를 모두 0으로 설정"
+    ],
+    "answer_index": 1,
+    "explanation": "PPO 기반 정렬에서 KL 패널티는 정책이 기준 모델에서 지나치게 멀어지지 않도록 제어한다.",
+    "evidence_quote": "PPO 기반 정렬에서 KL 패널티는 정책이 기준 모델에서 지나치게 멀어지지 않도록 제어한다.",
+    "source": {
+      "source": "sample_rlhf.md",
+      "page": 0,
+      "source_kind": "sample"
+    },
+    "origin": "seed",
+    "distractor_errors": {
+      "0": "concept_confusion",
+      "2": "concept_confusion",
+      "3": "concept_confusion"
+    }
+  },
+  {
+    "id": "seed-decoding-01",
+    "topic": "decoding",
+    "difficulty": "basic",
+    "question": "Greedy decoding은 다음 토큰을 어떻게 선택하는가?",
+    "choices": [
+      "매 단계 최고 확률 토큰",
+      "항상 가장 긴 토큰",
+      "사전의 첫 토큰",
+      "균등 무작위 토큰"
+    ],
+    "answer_index": 0,
+    "explanation": "Greedy decoding은 매 단계에서 가장 확률이 높은 토큰을 선택한다.",
+    "evidence_quote": "Greedy decoding은 매 단계에서 가장 확률이 높은 토큰을 선택한다.",
+    "source": {
+      "source": "sample_decoding.md",
+      "page": 0,
+      "source_kind": "sample"
+    },
+    "origin": "seed",
+    "distractor_errors": {
+      "1": "concept_confusion",
+      "2": "concept_confusion",
+      "3": "concept_confusion"
+    }
+  },
+  {
+    "id": "seed-decoding-02",
+    "topic": "decoding",
+    "difficulty": "basic",
+    "question": "여러 후보 문장을 유지하며 누적 점수를 비교하는 탐색은?",
+    "choices": [
+      "단어 정렬",
+      "Beam search",
+      "원-핫 인코딩",
+      "손실 역전파"
+    ],
+    "answer_index": 1,
+    "explanation": "Beam search는 여러 후보 시퀀스를 유지하면서 누적 점수를 비교한다.",
+    "evidence_quote": "Beam search는 여러 후보 시퀀스를 유지하면서 누적 점수를 비교한다.",
+    "source": {
+      "source": "sample_decoding.md",
+      "page": 0,
+      "source_kind": "sample"
+    },
+    "origin": "seed",
+    "distractor_errors": {
+      "0": "concept_confusion",
+      "2": "concept_confusion",
+      "3": "concept_confusion"
+    }
+  },
+  {
+    "id": "seed-decoding-03",
+    "topic": "decoding",
+    "difficulty": "intermediate",
+    "question": "Temperature를 1에서 0.3으로 낮추면 보통 분포는?",
+    "choices": [
+      "항상 균등해진다",
+      "토큰 순서가 뒤집힌다",
+      "높은 로짓 중심으로 뾰족해진다",
+      "음수 확률이 생긴다"
+    ],
+    "answer_index": 2,
+    "explanation": "Temperature를 낮추면 높은 로짓의 상대적 영향이 커져 확률 분포가 더 뾰족해진다.",
+    "evidence_quote": "Temperature를 낮추면 높은 로짓의 상대적 영향이 커져 확률 분포가 더 뾰족해진다.",
+    "source": {
+      "source": "sample_decoding.md",
+      "page": 0,
+      "source_kind": "sample"
+    },
+    "origin": "seed",
+    "distractor_errors": {
+      "0": "concept_confusion",
+      "1": "concept_confusion",
+      "3": "concept_confusion"
+    }
+  },
+  {
+    "id": "seed-decoding-04",
+    "topic": "decoding",
+    "difficulty": "intermediate",
+    "question": "생성 후보의 다양성을 늘리려고 Temperature를 높일 때의 효과는?",
+    "choices": [
+      "최고 확률만 1이 된다",
+      "어휘가 삭제된다",
+      "확률의 합이 0이 된다",
+      "낮은 확률 토큰의 상대적 선택 가능성이 커진다"
+    ],
+    "answer_index": 3,
+    "explanation": "Temperature를 높이면 분포가 완만해져 낮은 확률 토큰의 선택 가능성이 상대적으로 커진다.",
+    "evidence_quote": "Temperature를 높이면 분포가 완만해져 낮은 확률 토큰의 선택 가능성이 상대적으로 커진다.",
+    "source": {
+      "source": "sample_decoding.md",
+      "page": 0,
+      "source_kind": "sample"
+    },
+    "origin": "seed",
+    "distractor_errors": {
+      "0": "concept_confusion",
+      "1": "concept_confusion",
+      "2": "concept_confusion"
+    }
+  },
+  {
+    "id": "seed-top_k_top_p-01",
+    "topic": "top_k_top_p",
+    "difficulty": "basic",
+    "question": "Top-K에서 샘플링 후보를 정하는 기준은?",
+    "choices": [
+      "누적 확률 P만 이용",
+      "글자 수 순서",
+      "확률 상위 K개",
+      "알파벳 앞 K개"
+    ],
+    "answer_index": 2,
+    "explanation": "Top-K는 확률이 높은 상위 K개 토큰을 후보로 남긴 뒤 그 안에서 샘플링한다.",
+    "evidence_quote": "Top-K는 확률이 높은 상위 K개 토큰을 후보로 남긴 뒤 그 안에서 샘플링한다.",
+    "source": {
+      "source": "sample_top_k_top_p.md",
+      "page": 0,
+      "source_kind": "sample"
+    },
+    "origin": "seed",
+    "distractor_errors": {
+      "0": "concept_confusion",
+      "1": "concept_confusion",
+      "3": "concept_confusion"
+    }
+  },
+  {
+    "id": "seed-top_k_top_p-02",
+    "topic": "top_k_top_p",
+    "difficulty": "basic",
+    "question": "Top-P는 어떤 토큰 집합을 선택하는가?",
+    "choices": [
+      "항상 P개의 토큰",
+      "가장 긴 문장만",
+      "확률이 낮은 토큰만",
+      "확률순 누적 합이 P 이상이 되는 최소 집합"
+    ],
+    "answer_index": 3,
+    "explanation": "Top-P는 확률 내림차순으로 누적 확률이 P 이상이 되는 최소 후보 집합을 구성한다.",
+    "evidence_quote": "Top-P는 확률 내림차순으로 누적 확률이 P 이상이 되는 최소 후보 집합을 구성한다.",
+    "source": {
+      "source": "sample_top_k_top_p.md",
+      "page": 0,
+      "source_kind": "sample"
+    },
+    "origin": "seed",
+    "distractor_errors": {
+      "0": "concept_confusion",
+      "1": "concept_confusion",
+      "2": "concept_confusion"
+    }
+  },
+  {
+    "id": "seed-top_k_top_p-03",
+    "topic": "top_k_top_p",
+    "difficulty": "intermediate",
+    "question": "분포가 달라져도 K를 유지하는 Top-K와 다른 Top-P의 특징은?",
+    "choices": [
+      "후보 개수가 분포에 따라 달라진다",
+      "후보 개수가 언제나 K다",
+      "확률을 사용하지 않는다",
+      "항상 후보가 1개다"
+    ],
+    "answer_index": 0,
+    "explanation": "Top-K의 후보 개수는 K로 고정되지만 Top-P의 후보 개수는 확률 분포에 따라 달라진다.",
+    "evidence_quote": "Top-K의 후보 개수는 K로 고정되지만 Top-P의 후보 개수는 확률 분포에 따라 달라진다.",
+    "source": {
+      "source": "sample_top_k_top_p.md",
+      "page": 0,
+      "source_kind": "sample"
+    },
+    "origin": "seed",
+    "distractor_errors": {
+      "1": "concept_confusion",
+      "2": "concept_confusion",
+      "3": "concept_confusion"
+    }
+  },
+  {
+    "id": "seed-top_k_top_p-04",
+    "topic": "top_k_top_p",
+    "difficulty": "intermediate",
+    "question": "확률 [0.5, 0.3, 0.15, 0.05]에 Top-P=0.8을 적용할 때 후보 수는?",
+    "choices": [
+      "1개",
+      "2개",
+      "3개",
+      "4개"
+    ],
+    "answer_index": 1,
+    "explanation": "확률이 0.5, 0.3, 0.15, 0.05인 토큰에 Top-P=0.8을 적용하면 첫 두 토큰이 후보가 된다.",
+    "evidence_quote": "확률이 0.5, 0.3, 0.15, 0.05인 토큰에 Top-P=0.8을 적용하면 첫 두 토큰이 후보가 된다.",
+    "source": {
+      "source": "sample_top_k_top_p.md",
+      "page": 0,
+      "source_kind": "sample"
+    },
+    "origin": "seed",
+    "distractor_errors": {
+      "0": "concept_confusion",
+      "2": "concept_confusion",
+      "3": "concept_confusion"
+    }
+  },
+  {
+    "id": "seed-llm_evaluation-01",
+    "topic": "llm_evaluation",
+    "difficulty": "basic",
+    "question": "Perplexity가 주로 측정하는 것은?",
+    "choices": [
+      "사람의 연령",
+      "토큰 예측의 불확실성",
+      "문서 용량",
+      "GPU 전력"
+    ],
+    "answer_index": 1,
+    "explanation": "Perplexity는 모델이 실제 관측된 토큰에 부여한 확률을 바탕으로 예측의 불확실성을 측정한다.",
+    "evidence_quote": "Perplexity는 모델이 실제 관측된 토큰에 부여한 확률을 바탕으로 예측의 불확실성을 측정한다.",
+    "source": {
+      "source": "sample_llm_evaluation.md",
+      "page": 0,
+      "source_kind": "sample"
+    },
+    "origin": "seed",
+    "distractor_errors": {
+      "0": "concept_confusion",
+      "2": "concept_confusion",
+      "3": "concept_confusion"
+    }
+  },
+  {
+    "id": "seed-llm_evaluation-02",
+    "topic": "llm_evaluation",
+    "difficulty": "basic",
+    "question": "같은 평가 데이터와 토큰화에서 Perplexity가 감소했다면?",
+    "choices": [
+      "모든 답이 사실이다",
+      "사람의 선호가 완벽하다",
+      "실제 토큰을 더 높은 확률로 예측했다",
+      "지연 시간이 반드시 감소했다"
+    ],
+    "answer_index": 2,
+    "explanation": "같은 데이터와 토큰화 조건에서 Perplexity가 낮을수록 실제 토큰을 더 높은 확률로 예측한 것이다.",
+    "evidence_quote": "같은 데이터와 토큰화 조건에서 Perplexity가 낮을수록 실제 토큰을 더 높은 확률로 예측한 것이다.",
+    "source": {
+      "source": "sample_llm_evaluation.md",
+      "page": 0,
+      "source_kind": "sample"
+    },
+    "origin": "seed",
+    "distractor_errors": {
+      "0": "concept_confusion",
+      "1": "concept_confusion",
+      "3": "concept_confusion"
+    }
+  },
+  {
+    "id": "seed-llm_evaluation-03",
+    "topic": "llm_evaluation",
+    "difficulty": "intermediate",
+    "question": "참조 문장과의 n-gram 정밀도를 중심으로 보는 지표는?",
+    "choices": [
+      "학습률",
+      "배치 크기",
+      "KL 패널티",
+      "BLEU"
+    ],
+    "answer_index": 3,
+    "explanation": "BLEU는 생성 텍스트와 참조 텍스트의 n-gram 정밀도를 중심으로 평가하며 짧은 출력에는 길이 패널티를 적용한다.",
+    "evidence_quote": "BLEU는 생성 텍스트와 참조 텍스트의 n-gram 정밀도를 중심으로 평가하며 짧은 출력에는 길이 패널티를 적용한다.",
+    "source": {
+      "source": "sample_llm_evaluation.md",
+      "page": 0,
+      "source_kind": "sample"
+    },
+    "origin": "seed",
+    "distractor_errors": {
+      "0": "concept_confusion",
+      "1": "concept_confusion",
+      "2": "concept_confusion"
+    }
+  },
+  {
+    "id": "seed-llm_evaluation-04",
+    "topic": "llm_evaluation",
+    "difficulty": "intermediate",
+    "question": "참조 요약의 내용이 생성 요약에 포함된 정도를 비교할 때 흔히 쓰는 지표는?",
+    "choices": [
+      "ROUGE",
+      "토큰 ID",
+      "Epoch",
+      "Temperature"
+    ],
+    "answer_index": 0,
+    "explanation": "ROUGE는 요약 평가에 자주 쓰이며 참조 텍스트의 내용이 얼마나 포함되었는지를 비교한다.",
+    "evidence_quote": "ROUGE는 요약 평가에 자주 쓰이며 참조 텍스트의 내용이 얼마나 포함되었는지를 비교한다.",
+    "source": {
+      "source": "sample_llm_evaluation.md",
+      "page": 0,
+      "source_kind": "sample"
+    },
+    "origin": "seed",
+    "distractor_errors": {
+      "1": "concept_confusion",
+      "2": "concept_confusion",
+      "3": "concept_confusion"
+    }
+  }
+]

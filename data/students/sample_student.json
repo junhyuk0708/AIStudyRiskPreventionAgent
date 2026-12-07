@@ -1,0 +1,6 @@
+{
+  "student_id": "demo",
+  "mastery_score": {"prompt_engineering": 0.82, "transformer": 0.68, "rlhf": 0.38, "decoding": 0.55, "top_k_top_p": 0.42, "llm_evaluation": 0.35},
+  "recent_accuracy": 0.58,
+  "wrong_history": []
+}
